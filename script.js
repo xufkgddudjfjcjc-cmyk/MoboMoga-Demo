@@ -1,47 +1,6 @@
-const translations = {
-  en: {
-    navStory:"Story",navMenu:"Menu",navSake:"Sake",navVisit:"Visit",reserve:"Reserve",
-    eyebrow:"RIVER VALLEY · SINGAPORE",heroCopy:"A tiny door. A warm counter. A night of Japanese food, sake and a little disco.",
-    exploreMenu:"Explore menu",bookTable:"Book a table",storyEyebrow:"THE HIDDEN DOOR",storyTitle:"A little place with a big personality.",
-    storyText:"Step through the tiny entrance and find an intimate Japanese bar built around an open kitchen and a U-shaped counter. Come for carefully selected sake and izakaya favourites; stay for the late-night lights.",
-    statReviews:"Google reviews",statSeats:"approx. intimate seats",statHours:"PM · Mon–Sat",menuEyebrow:"FROM THE KITCHEN",menuTitle:"Izakaya, with a twist.",askMenu:"Ask about tonight's menu →",
-    menuNote:"Menu items and availability change. Please confirm current offerings with the restaurant.",
-    sakeEyebrow:"THE SAKE BAR",sakeTitle:"Tell us what you like. We'll pour from there.",
-    sakeText:"Light, floral, dry, rich, warm or chilled — the sake list is part of the experience. Ask the bar for a recommendation to match your food and mood.",
-    visitEyebrow:"FIND THE DOOR",visitTitle:"UE Square · River Valley"
-  },
-  ja: {
-    navStory:"物語",navMenu:"お品書き",navSake:"日本酒",navVisit:"アクセス",reserve:"予約",
-    eyebrow:"リバーバレー · シンガポール",heroCopy:"小さな扉の向こうに、温かなカウンター。日本料理と日本酒、そして少しのディスコ。",
-    exploreMenu:"お品書きを見る",bookTable:"席を予約する",storyEyebrow:"隠れ家の入口",storyTitle:"小さな空間、大きな個性。",
-    storyText:"小さな入口をくぐると、オープンキッチンとU字カウンターの親密な日本酒バー。こだわりの日本酒と居酒屋料理、夜の光をお楽しみください。",
-    statReviews:"Google クチコミ",statSeats:"小さな店内",statHours:"17:00–22:30 · 月–土",menuEyebrow:"厨房から",menuTitle:"ひと味違う居酒屋。",askMenu:"今夜のお品書きを聞く →",
-    menuNote:"料理内容や提供状況は変更される場合があります。最新情報は店舗へご確認ください。",
-    sakeEyebrow:"日本酒バー",sakeTitle:"好みを教えてください。そこから一杯を。",
-    sakeText:"軽やか、華やか、辛口、濃醇、燗、冷や。料理と気分に合わせて、スタッフがおすすめをご案内します。",
-    visitEyebrow:"入口を探す",visitTitle:"UE Square · River Valley"
-  },
-  zh: {
-    navStory:"关于",navMenu:"菜单",navSake:"日本酒",navVisit:"地址",reserve:"预约",
-    eyebrow:"新加坡 · River Valley",heroCopy:"一扇小门，一张温暖的吧台，一晚日本料理、日本酒与一点迪斯科。",
-    exploreMenu:"查看菜单",bookTable:"预约座位",storyEyebrow:"隐藏的小门",storyTitle:"空间不大，个性很大。",
-    storyText:"穿过低调的小门，里面是一间围绕开放式厨房与U形吧台打造的日式酒吧。来喝精选日本酒、吃居酒屋料理，也留下来感受夜晚的灯光。",
-    statReviews:"Google 评价",statSeats:"私密座位",statHours:"17:00–22:30 · 周一至周六",menuEyebrow:"厨房出品",menuTitle:"不一样的居酒屋。",askMenu:"询问今晚菜单 →",
-    menuNote:"菜品和供应情况可能变化，请以店内最新信息为准。",
-    sakeEyebrow:"日本酒吧",sakeTitle:"告诉我们你的口味，我们来为你选酒。",
-    sakeText:"清爽、花香、辛口、浓郁、温饮或冰饮——日本酒本身就是体验的一部分。告诉吧台你的喜好，让我们为料理和心情搭配一杯。",
-    visitEyebrow:"寻找这扇门",visitTitle:"UE Square · River Valley"
-  }
-};
-const lang = document.getElementById("lang");
-function applyLang(code){
-  document.documentElement.lang = code === "ja" ? "ja" : code === "zh" ? "zh-CN" : "en";
-  document.querySelectorAll("[data-i18n]").forEach(el=>{
-    const key = el.dataset.i18n;
-    if(translations[code][key]) el.textContent = translations[code][key];
-  });
-  localStorage.setItem("mobomoga-lang", code);
-}
-lang.addEventListener("change", e=>applyLang(e.target.value));
-const saved = localStorage.getItem("mobomoga-lang") || "en";
-lang.value = saved; applyLang(saved);
+const T={
+en:{story:"Story",menu:"Menu",sake:"Sake",visit:"Visit",reserve:"Reserve",kicker:"RIVER VALLEY · SINGAPORE",hero:"A hidden Japanese izakaya for good food, great sake and late-night conversations.",viewMenu:"View menu",book:"Book a table",storyTitle:"Small door.<br><em>Big night.</em>",storyText:"A warm, intimate room tucked inside UE Square. MoboMoga brings together Japanese comfort food, a serious sake selection and a playful late-night atmosphere.",menuTitle:"From the kitchen",ask:"Ask about tonight →",oden:"Slow-simmered Japanese comfort food.",sashimi:"A seasonal selection from the sea.",karaage:"Crisp, juicy and made for sharing.",plates:"Izakaya favourites for the table.",note:"Concept menu only. Confirm current dishes and prices with the restaurant.",sakeTitle:"Find your pour.",sakeText:"Dry or fragrant. Crisp or rich. Chilled or warm. Tell the bar what you like and let the bottle choose the rest.",languageText:"A dedicated language switch makes the experience friendlier for international guests and Japanese diners.",reserveTitle:"Make tonight<br><em>your night.</em>",reserveText:"Use the restaurant's existing booking system for live availability. This demo button is a placeholder until the owner approves the final link.",visitTitle:"Find the<br><em>hidden door.</em>"},
+ja:{story:"物語",menu:"お品書き",sake:"日本酒",visit:"アクセス",reserve:"予約",kicker:"リバーバレー · シンガポール",hero:"おいしい料理、こだわりの日本酒、そして夜の会話を楽しむ隠れ家居酒屋。",viewMenu:"お品書き",book:"席を予約する",storyTitle:"小さな入口。<br><em>大きな夜。</em>",storyText:"UE Squareにひっそり佇む温かな空間。日本の家庭料理、こだわりの日本酒、そして遊び心のある夜の雰囲気をお楽しみください。",menuTitle:"厨房から",ask:"今夜のお品書きを聞く →",oden:"じっくり煮込んだ日本の味。",sashimi:"季節の魚を使った盛り合わせ。",karaage:"外はカリッと、中はジューシー。",plates:"みんなで楽しむ居酒屋の定番。",note:"コンセプト用メニューです。料理と価格は店舗へご確認ください。",sakeTitle:"好みの一杯を。",sakeText:"辛口、香り高く、軽やか、濃醇。冷やでも燗でも。好みを伝えて、あとはおまかせください。",languageText:"言語切替を用意し、海外からのお客様や日本語話者にも使いやすい体験を目指します。",reserveTitle:"今夜を<br><em>特別な夜に。</em>",reserveText:"空席は店舗の既存予約システムをご利用ください。このデモの予約ボタンは、オーナー承認後に正式リンクへ差し替えます。",visitTitle:"隠れた<br><em>入口を探す。</em>"},
+zh:{story:"关于",menu:"菜单",sake:"日本酒",visit:"地址",reserve:"预约",kicker:"新加坡 · RIVER VALLEY",hero:"藏在街角的日式居酒屋：好料理、好日本酒，还有适合夜晚的聊天氛围。",viewMenu:"查看菜单",book:"预约座位",storyTitle:"小小入口。<br><em>大大夜晚。</em>",storyText:"藏在 UE Square 的温暖小空间。这里把日式家常料理、精选日本酒和轻松的夜间氛围放在一起。",menuTitle:"厨房出品",ask:"询问今晚菜单 →",oden:"慢火炖煮的日式暖心料理。",sashimi:"根据季节变化的刺身精选。",karaage:"外脆里嫩，适合分享。",plates:"适合大家一起吃的居酒屋小菜。",note:"这是概念菜单，正式上线前请向餐厅确认菜品和价格。",sakeTitle:"找到你的那一杯。",sakeText:"辛口、花香、清爽、浓郁；冰饮或温饮。告诉吧台你的口味，剩下的交给我们。",languageText:"清晰的语言切换，让国际游客和日语使用者都能更轻松地了解餐厅。",reserveTitle:"让今晚<br><em>成为你的夜晚。</em>",reserveText:"实时空位请使用餐厅现有预约系统。这个 Demo 的预约按钮将在获得店家确认后替换成正式链接。",visitTitle:"寻找那扇<br><em>隐藏的小门。</em>"}};
+function apply(code){document.documentElement.lang=code==="ja"?"ja":code==="zh"?"zh-CN":"en";document.querySelectorAll("[data-t]").forEach(e=>{let v=T[code][e.dataset.t];if(v)e.innerHTML=v});localStorage.setItem("mm-lang",code)}
+const sel=document.querySelector("#lang");sel.value=localStorage.getItem("mm-lang")||"en";apply(sel.value);sel.onchange=()=>apply(sel.value);
