@@ -24,3 +24,14 @@
   .experience div{border-right:0;border-bottom:1px solid var(--line);padding:18px 7vw}
   .experience div:last-child{border-bottom:0}
 }
+
+/* V4.1 mobile header/anchor fix */
+:root{scroll-padding-top:96px}
+[id]{scroll-margin-top:96px}
+.site-header{z-index:90}
+@media(max-width:850px){
+  .site-header{top:23px}
+  .hero{padding-top:105px}
+  .mobile-nav{top:92px}
+  .section,.language,.reserve{scroll-margin-top:96px}
+}

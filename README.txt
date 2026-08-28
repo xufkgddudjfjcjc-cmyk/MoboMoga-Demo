@@ -11,3 +11,5 @@ Before commercial/public launch:
 - Obtain owner permission.
 - Replace any concept artwork with owner-approved/licensed photos.
 - Confirm current menu, prices, opening hours and reservation URL.
+
+V4.1 fixes mobile sticky-header overlap and anchor scroll positioning.
