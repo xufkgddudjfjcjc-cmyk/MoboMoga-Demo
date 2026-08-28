@@ -1,1 +1,13 @@
-Unofficial MoboMoga concept demo. Get owner permission before commercial/public use; verify all menu, hours, photos and booking information before launch.
+MoboMoga V4 — unofficial concept demo
+========================================
+Improvements:
+- Better mobile navigation and menu button
+- Mobile-friendly experience strip
+- Stronger "hidden entrance / sake / disco" positioning
+- Clear legal/demo note
+- Multilingual switch retained
+
+Before commercial/public launch:
+- Obtain owner permission.
+- Replace any concept artwork with owner-approved/licensed photos.
+- Confirm current menu, prices, opening hours and reservation URL.
