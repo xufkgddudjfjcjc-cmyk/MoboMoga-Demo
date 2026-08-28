@@ -1,4 +1,1 @@
-MoboMoga V2 concept demo
-==========================
-This is an unofficial concept/demo, not the restaurant's official website.
-Before commercial use, get permission from the owner and replace illustrative assets with licensed/approved photos, menu data, hours and booking links.
+Unofficial MoboMoga concept demo. Get owner permission before commercial/public use; verify all menu, hours, photos and booking information before launch.

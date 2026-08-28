@@ -1,76 +1,51 @@
 <!doctype html>
-<html lang="en">
+<html lang="zh-CN">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="MoboMoga — Japanese Izakaya & Sake Bar concept website demo">
-<title>MoboMoga — Japanese Izakaya & Sake Bar</title>
-<link rel="stylesheet" href="styles.css">
+<meta name="description" content="MoboMoga — Japanese Izakaya & Sake Bar concept website demo in Singapore.">
+<title>MoboMoga — モボモガ</title><link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <div class="demo">CONCEPT DEMO · NOT THE OFFICIAL MOBO MOGA WEBSITE</div>
 <header>
-  <a class="logo" href="#top"><b>M</b><span>MoboMoga<small>モボモガ · SAKE BAR</small></span></a>
-  <nav><a href="#story" data-t="story">Story</a><a href="#menu" data-t="menu">Menu</a><a href="#sake" data-t="sake">Sake</a><a href="#visit" data-t="visit">Visit</a></nav>
-  <div class="tools"><select id="lang"><option value="en">EN</option><option value="ja">日本語</option><option value="zh">中文</option></select><a class="gold" href="#reserve" data-t="reserve">Reserve</a></div>
+<a class="logo" href="#top"><b>M</b><span>MoboMoga<small>モボモガ · SAKE BAR · IZAKAYA</small></span></a>
+<nav><a href="#story" data-k="story">关于</a><a href="#menu" data-k="menu">菜单</a><a href="#sake" data-k="sake">日本酒</a><a href="#visit" data-k="visit">地址</a></nav>
+<div class="tools"><select id="lang"><option value="zh">中文</option><option value="ja">日本語</option><option value="en">EN</option></select><a class="gold" href="#reserve" data-k="reserve">预约</a></div>
 </header>
-
 <main id="top">
 <section class="hero">
-  <div class="hero-copy">
-    <div class="kicker" data-t="kicker">RIVER VALLEY · SINGAPORE</div>
-    <h1>Mobo<span>Moga</span></h1>
-    <div class="jp">モボモガ</div>
-    <p data-t="hero">A hidden Japanese izakaya for good food, great sake and late-night conversations.</p>
-    <div class="buttons"><a class="gold" href="#menu" data-t="viewMenu">View menu</a><a class="outline" href="#reserve" data-t="book">Book a table</a></div>
-    <div class="facts"><span>● MON–SAT</span><span>17:00–22:30</span><span>UE SQUARE</span></div>
-  </div>
-  <div class="hero-photo">
-    <div class="photo-frame">
-      <div class="neon">日本酒<br><small>SAKE</small></div>
-      <div class="bottles"><i></i><i></i><i></i><i></i><i></i><i></i></div>
-      <div class="counter"></div>
-      <span class="vertical">居酒屋 · IZAKAYA</span>
-    </div>
-  </div>
+<div>
+<div class="kicker" data-k="kicker">新加坡 · RIVER VALLEY</div>
+<h1>Mobo<span>Moga</span></h1><div class="jp">モボモガ</div>
+<p class="lead" data-k="hero">藏在 River Valley 的日式居酒屋。精选日本酒、居酒屋料理，以及属于夜晚的灯光与音乐。</p>
+<div class="buttons"><a class="gold" href="#menu" data-k="view">查看菜单</a><a class="outline" href="#reserve" data-k="book">预约座位</a></div>
+<div class="facts"><span>● MON–SAT</span><span>17:00–22:30</span><span>UE SQUARE</span></div>
+</div>
+<div class="hero-img">
+<div class="small-door"><span>モボ<br>モガ</span></div><div class="disco"></div>
+<div class="bottles"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="counter"></div>
+<div class="vertical">日本酒 · 居酒屋</div>
+</div>
 </section>
+<div class="ticker">日本酒　✦　居酒屋　✦　おでん　✦　乾杯　✦　SAKE　✦　JAPANESE FOOD</div>
 
-<div class="marquee"><span>日本酒</span> ✦ IZAKAYA ✦ おでん ✦ SAKE ✦ 乾杯 ✦ JAPANESE FOOD ✦</div>
+<section id="story" class="section story"><div class="label">01 / STORY</div><div><h2 data-k="storyTitle">一扇小门。<br><em>一个大大的夜晚。</em></h2><p data-k="storyText">藏在 UE Square 的温暖小空间。小巧的入口、开放式厨房、U 形吧台，加上精选日本酒与居酒屋料理，让这里更像一个需要亲自发现的夜晚目的地。</p><div class="quote">「食べて、飲んで、笑う。」<small>Eat · Drink · Laugh</small></div></div></section>
 
-<section id="story" class="section story">
-  <div class="label">01 / <span data-t="story">STORY</span></div>
-  <div><h2 data-t="storyTitle">Small door.<br><em>Big night.</em></h2><p data-t="storyText">A warm, intimate room tucked inside UE Square. MoboMoga brings together Japanese comfort food, a serious sake selection and a playful late-night atmosphere.</p><div class="quote">「食べて、飲んで、笑う。」<small>Eat. Drink. Laugh.</small></div></div>
-</section>
+<section id="menu" class="section dark"><div class="top"><div><div class="label">02 / MENU</div><h2 data-k="menuTitle">从厨房，到你的桌上。</h2></div><a class="arrow" href="#reserve" data-k="ask">询问今晚菜单 →</a></div>
+<div class="cards">
+<article><div class="dish d1">🍢</div><h3>Shizuoka Oden</h3><p data-k="oden">静冈风关东煮，慢火炖煮的日式暖心料理。</p><b>おでん</b></article>
+<article><div class="dish d2">🍣</div><h3>Sashimi</h3><p data-k="sashimi">根据季节变化的刺身精选。</p><b>刺身</b></article>
+<article><div class="dish d3">🍗</div><h3>Chicken Karaage</h3><p data-k="karaage">外脆里嫩，适合分享。</p><b>唐揚げ</b></article>
+<article><div class="dish d4">🍜</div><h3>Yakisoba</h3><p data-k="yakisoba">日式炒面，适合搭配一杯日本酒。</p><b>焼きそば</b></article>
+</div><p class="note" data-k="note">以上为概念展示。正式上线前请由店家确认最新菜品、价格与供应情况。</p></section>
 
-<section id="menu" class="section menu">
-  <div class="section-top"><div><div class="label">02 / MENU</div><h2 data-t="menuTitle">From the kitchen</h2></div><a href="#reserve" class="arrow" data-t="ask">Ask about tonight →</a></div>
-  <div class="cards">
-    <article><div class="dish d1">🍢</div><h3>Oden</h3><p data-t="oden">Slow-simmered Japanese comfort food.</p><b>おでん</b></article>
-    <article><div class="dish d2">🍣</div><h3>Sashimi</h3><p data-t="sashimi">A seasonal selection from the sea.</p><b>刺身</b></article>
-    <article><div class="dish d3">🍗</div><h3>Karaage</h3><p data-t="karaage">Crisp, juicy and made for sharing.</p><b>唐揚げ</b></article>
-    <article><div class="dish d4">🥟</div><h3>Small Plates</h3><p data-t="plates">Izakaya favourites for the table.</p><b>小皿料理</b></article>
-  </div>
-  <p class="note" data-t="note">Concept menu only. Confirm current dishes and prices with the restaurant.</p>
-</section>
+<section id="sake" class="section sake"><div class="sake-art"><div class="glow"></div><div class="bottle"><span>日本<br>酒</span><small>SAKE</small></div></div><div><div class="label">03 / SAKE</div><h2 data-k="sakeTitle">找到属于你的那一杯。</h2><p data-k="sakeText">辛口、花香、清爽、浓郁；冰饮或温饮。告诉吧台你的口味，让他们为料理和心情找到合适的一杯。</p><div class="tags"><span>JUNMAI</span><span>GINJO</span><span>DAIGINJO</span><span>HOT / COLD</span></div></div></section>
 
-<section id="sake" class="section sake">
-  <div class="sake-art"><div class="bottle-big"><span>日本<br>酒</span><small>SAKE</small></div><div class="glow"></div></div>
-  <div><div class="label">03 / SAKE</div><h2 data-t="sakeTitle">Find your pour.</h2><p data-t="sakeText">Dry or fragrant. Crisp or rich. Chilled or warm. Tell the bar what you like and let the bottle choose the rest.</p><div class="tags"><span>JUNMAI</span><span>GINJO</span><span>DAIGINJO</span><span>HOT / COLD</span></div></div>
-</section>
+<section class="language"><div><div class="label">04 / LANGUAGE</div><h2>一个酒吧。<br><em>三种语言。</em></h2><p data-k="langText">让来自不同地方的客人，都能更轻松地了解菜单、氛围与预约方式。</p></div><div class="kanji"><span>日本酒</span><span>居酒屋</span><span>乾杯</span><span>モボモガ</span></div></section>
 
-<section class="language">
-  <div><div class="label">04 / LANGUAGE</div><h2>One bar.<br><em>Three languages.</em></h2><p data-t="languageText">A dedicated language switch makes the experience friendlier for international guests and Japanese diners.</p></div>
-  <div class="kanji"><span>日本酒</span><span>居酒屋</span><span>乾杯</span><span>モボモガ</span></div>
-</section>
+<section id="reserve" class="reserve"><div><div class="label">05 / RESERVATION</div><h2 data-k="reserveTitle">今晚，<br><em>见面吧。</em></h2><p data-k="reserveText">这里先保留为 Demo。获得店家确认后，再把按钮接到他们实际使用的预约系统。</p></div><div class="reserve-box"><small>MOBO MOGA</small><strong>207 River Valley Road</strong><span>#01-58 River Wing, UE Square, Singapore 238275</span><a class="gold" href="tel:+6562193430">+65 6219 3430</a><a class="outline" target="_blank" rel="noopener" href="https://www.instagram.com/mobomogasakebar/">Instagram</a></div></section>
 
-<section id="reserve" class="reserve">
-  <div><div class="label">05 / RESERVATION</div><h2 data-t="reserveTitle">Make tonight<br><em>your night.</em></h2><p data-t="reserveText">Use the restaurant's existing booking system for live availability. This demo button is a placeholder until the owner approves the final link.</p></div>
-  <div class="reserve-box"><div><small>MOBO MOGA</small><strong>207 River Valley Rd</strong><span>#01-58 River Wing, UE Square</span></div><a class="gold" href="tel:+6562193430">+65 6219 3430</a><a class="outline" href="https://www.instagram.com/mobomogasakebar/" target="_blank" rel="noopener">Instagram</a></div>
-</section>
-
-<section id="visit" class="section visit">
-  <div><div class="label">06 / VISIT</div><h2 data-t="visitTitle">Find the<br><em>hidden door.</em></h2><p>207 River Valley Road, #01-58 River Wing, UE Square, Singapore 238275</p><div class="hours"><b>MON–SAT</b> · 17:00–22:30<br><b>SUNDAY</b> · CLOSED</div></div>
-  <div class="map"><div class="roads"></div><div class="pin">●</div><div class="maptext">UE SQUARE<small>RIVER VALLEY ROAD</small></div></div>
-</section>
+<section id="visit" class="section visit"><div><div class="label">06 / VISIT</div><h2 data-k="visitTitle">寻找那扇<br><em>隐藏的小门。</em></h2><p>207 River Valley Road, #01-58 River Wing, UE Square, Singapore 238275</p><div class="hours"><b>MON–SAT</b> · 17:00–22:30<br><b>SUNDAY</b> · CLOSED</div></div><div class="map"><div class="roads"></div><div class="pin">●</div><div class="maptext">UE SQUARE<small>RIVER VALLEY ROAD</small></div></div></section>
 </main>
 <footer><strong>MoboMoga</strong><span>モボモガ · Japanese Izakaya & Sake Bar</span><span>Concept demo · 2026</span></footer>
 <script src="script.js"></script>
